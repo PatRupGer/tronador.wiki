@@ -21,3 +21,14 @@
 
 * Bassline duplication and wideening (Bass is heavy in one line and other line is "highlihtling and widening")
     * https://www.youtube.com/shorts/-gXUUGA9aH0
+* parallel distortion (bassline widening with parralel processing
+    * https://www.youtube.com/shorts/zIBYPL9dxc4
+
+# Build Up
+
+* Stutter build up slide in
+    * https://www.youtube.com/shorts/Ay7yLuYTl0w
+* Stutter build up using miditrack + gate to open up to vocal 
+    * https://www.youtube.com/shorts/aVLr4atdxks
+* Song introduction 5 tips 
+    * https://www.youtube.com/shorts/Jzs-wM-H29A
