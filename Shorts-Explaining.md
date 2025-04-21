@@ -5,9 +5,10 @@
 
 # Mastering 
 
+* Kick & Bass combined loundness +3db
+    * https://www.youtube.com/shorts/yM__-Lsc7pk
 * With reference track
     * https://youtube.com/shorts/b6q3l957_2o?si=J29vCbI07vP_-zUc
-
 * Top down mixing (Kick first, then Bass then the others)
     * https://youtube.com/shorts/FcFiEIhiQjg?si=XBmcQY8I2_aKd5Bv
 
@@ -19,6 +20,8 @@
 
 # Bass
 
+* Bassline woble with noise 
+    * https://www.youtube.com/shorts/mXfNxeODd6U 
 * Bassline duplication and wideening (Bass is heavy in one line and other line is "highlihtling and widening")
     * https://www.youtube.com/shorts/-gXUUGA9aH0
 * parallel distortion (bassline widening with parralel processing
