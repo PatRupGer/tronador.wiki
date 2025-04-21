@@ -17,7 +17,14 @@
 
 * Fette synths (welche sich sicherlich mit vital nachbilden lassen) + Processing of Synth 
     * https://youtube.com/shorts/Kc-u_c-8ymo?si=_I-QsjomAhRIEdb8
+* Add a little Humanlike variation for more organic feeling
+    * https://www.youtube.com/shorts/5N0BLjQuHOw
+* "growlng" "rawing" vibtrating synth sound
+    * https://www.youtube.com/shorts/j83h-dzt7fg 
 
+## Vital 
+* Raw Powerful Lead Setup
+    * https://www.youtube.com/shorts/G1Oy2IBQaAk
 # Bass
 
 * Bassline woble with noise 
@@ -35,3 +42,8 @@
     * https://www.youtube.com/shorts/aVLr4atdxks
 * Song introduction 5 tips 
     * https://www.youtube.com/shorts/Jzs-wM-H29A
+
+# Plugin Explanation  
+
+* Echo Stock Plugin 
+    * https://www.youtube.com/shorts/1x7rr7dE4zw
