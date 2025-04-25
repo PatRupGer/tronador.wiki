@@ -47,3 +47,7 @@
 
 * Echo Stock Plugin 
     * https://www.youtube.com/shorts/1x7rr7dE4zw
+
+
+* Harder Styles Production (mostly frutiloops)
+    * https://www.youtube.com/@onpointsamples
