@@ -1,0 +1,19 @@
+### Kick
+- PreProcess 
+    - saturator (to add harmonics) -> sounds similar on small and big systems 
+    - eq bossted at kick fundamental (49hz) and removed boxiness at around 380 hz
+    - add soft glue compression to smoothen out the abouve settings 
+- Parrallel Processing Chain
+    - Adding Effekt Rack and leave the clean kick as it is for ppunch and power 
+    - Add a "second" chain to the effect rack and do prozeccing 
+- Gossen Dirty Prozessing Chain 
+    - Saturate( strong drive, dip in kurve at 400 to remove boxines) 
+    - Overdrive(strong drive on mit range for gossen vibe)
+    - Redux for bit redxing (gives dirtyness feeling)
+    - LFO on gossenkick chain volume (to make it a little virbrant and playfull )
+    - small room reverb more dry then wet to make the gossenpower reflect in the room 
+    - eq and highcut from 1k hz (since we want to add groov via percussions) 
+    - add limiter to newer over shoot 
+- Macro processing 
+    - gossenpower == gossen side chain volume 
+    - gossen dirt == reduxing bit depth
