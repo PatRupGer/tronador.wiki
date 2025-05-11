@@ -30,6 +30,14 @@
 - little spectral resoator for artificial sound low dry/wet
 - eq again to clear low mids again
 
+### Kick and Bas Post processing
+- bass mono util - since lows need no stereo
+- saturation for together fullness und warmth
+- eq and dip around 400 (200-600h) to again remove added boxines (make it more heavy)
+- soft gluecompression to not remove to much power from kick bt still make it sound more together
+- limitner for safety, to not fall ito compression
+
+
 ###Undone Yet 
 - dotted 8th note for syncopation. 
 - gate (will shorten a clap or hi hat for more snappiness)
