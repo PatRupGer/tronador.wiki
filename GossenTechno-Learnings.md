@@ -1,4 +1,5 @@
 ### Kick
+- Kick3 with Fundamental = 49Hz  
 - PreProcess 
     - saturator (to add harmonics) -> sounds similar on small and big systems 
     - eq bossted at kick fundamental (49hz) and removed boxiness at around 380 hz
@@ -17,3 +18,7 @@
 - Macro processing 
     - gossenpower == gossen side chain volume 
     - gossen dirt == reduxing bit depth
+
+### Bass
+- Ableton Wavetable with 1 Osc (not 2) 
+- 
