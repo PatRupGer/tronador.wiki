@@ -21,4 +21,15 @@
 
 ### Bass
 - Ableton Wavetable with 1 Osc (not 2) 
-- 
+- added filter frequenzies on env2 for on modulation on playtime
+- sturation
+- redx for gossen vibe 
+- overdrive to boost this even more 
+- eq to cleare low mids from 200h to 1,6khz
+- sidchain with kick to ad a pumping feeling
+- little spectral resoator for artificial sound low dry/wet
+- eq again to clear low mids again
+
+###Undone Yet 
+- dotted 8th note for syncopation. 
+- gate (will shorten a clap or hi hat for more snappiness)
