@@ -30,12 +30,26 @@
 - little spectral resoator for artificial sound low dry/wet
 - eq again to clear low mids again
 
+### Snapback 
+- add a reversed Click sound right before the kick, so it feels like you get "socked" into the kick
+- i tried 
+  - using the "click" from my kick and reversing it
+     - dafür muss man auf einem audiotrack das signal aufnehmen - audio from "resampling"
+     - recording für den specifischen track aktivieren
+     - aufname starten mit record button ganz oben 
+     - nach ein paar hit kann man das stoppen und dann das audio "processen"
+     - dazu muss man den teil des audios markieren den man benutzen will (click bereich des kicks) 
+     - dann kann man über rechtsklick ds zu einem neuem miditrack machen und dort
+     - kannn man das audio im "slice" dann über einen weiteren rechtklick reversen
+     - das midi muss dann so platziert werden das es vor dem kick abgespielt wird
+
 ### Kick and Bas Post processing
 - bass mono util - since lows need no stereo
 - saturation for together fullness und warmth
 - eq and dip around 400 (200-600h) to again remove added boxines (make it more heavy)
 - soft gluecompression to not remove to much power from kick bt still make it sound more together
 - limitner for safety, to not fall ito compression
+
 
 
 ###Undone Yet 
