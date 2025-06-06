@@ -43,3 +43,4 @@
 - gate (will shorten a clap or hi hat for more snappiness)
 - voice processing, one dry voice and one with strong compressiong for thinkness
 - dassh glitch showedd how to add bass via vital and cut out specific harmonies to fit to the sound
+- saturation chains for lows, mids, highs, - do not add harmonics to lows but only highs
