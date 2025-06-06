@@ -1,8 +1,15 @@
 ### Kick
 - Kick3 with Fundamental = 49Hz  
+- saturator chain - this will let the sound be much more aggessive and punchy in low mids
+  - added effekt rack with 3 chains
+  - low (below 120hz) no change
+  - 120 (150hz - 3k hz) added Saturation and ovrdrive and another eq to remove added stupidity
+      - as saturator use waveshaper sind analog clip will only add any uneven harmonic) 
+            -  analog clip adding only any uneven hamonic is good in soo far it does not introduce additional sub frquencies
+      - overdrive (add even mor distortion in mid section)
+      - second eq haevy proceeing (through sweeping) i reduced a lot of unwanted frequencies
 - PreProcess 
-    - saturator (to add harmonics) -> sounds similar on small and big systems 
-    - eq bossted at kick fundamental (49hz) and removed boxiness at around 380 hz
+   - eq bossted at kick fundamental (49hz) and removed boxiness at around 380 hz
     - add soft glue compression to smoothen out the abouve settings 
 - Parrallel Processing Chain
     - Adding Effekt Rack and leave the clean kick as it is for ppunch and power 
