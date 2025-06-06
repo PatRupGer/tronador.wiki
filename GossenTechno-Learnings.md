@@ -41,3 +41,5 @@
 ###Undone Yet 
 - dotted 8th note for syncopation. 
 - gate (will shorten a clap or hi hat for more snappiness)
+- voice processing, one dry voice and one with strong compressiong for thinkness
+- dassh glitch showedd how to add bass via vital and cut out specific harmonies to fit to the sound
