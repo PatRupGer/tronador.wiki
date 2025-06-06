@@ -4,7 +4,7 @@
   - added effekt rack with 3 chains
   - low (below 120hz) no change
   - 120 (150hz - 3k hz) added Saturation and ovrdrive and another eq to remove added stupidity
-      - as saturator use waveshaper sind analog clip will only add any uneven harmonic) 
+      - as saturator use waveshaper since analog clip will only add any uneven harmonic) 
             -  analog clip adding only any uneven hamonic is good in soo far it does not introduce additional sub frquencies
       - overdrive (add even mor distortion in mid section)
       - second eq haevy proceeing (through sweeping) i reduced a lot of unwanted frequencies
