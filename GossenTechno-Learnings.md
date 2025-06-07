@@ -49,7 +49,8 @@
      - dann kann man über rechtsklick ds zu einem neuem miditrack machen und dort
      - kannn man das audio im "slice" dann über einen weiteren rechtklick reversen
      - das midi muss dann so platziert werden das es vor dem kick abgespielt wird
-
+### Rim (Rand von der Tom) 
+- added quitly for syncopation ( unrythmic element)
 ### Kick and Bas Post processing
 - bass mono util - since lows need no stereo
 - saturation for together fullness und warmth
