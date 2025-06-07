@@ -61,6 +61,14 @@
 
 
 ###Undone Yet 
+- Synth 
+ - stab synth
+ - athmo pads
+ - acid line /bass synth
+ - rave lead
+ - droning synth
+ - gated sequenz/arp
+ 
 - dotted 8th note for syncopation. 
 - gate (will shorten a clap or hi hat for more snappiness)
 - voice processing, one dry voice and one with strong compressiong for thinkness
