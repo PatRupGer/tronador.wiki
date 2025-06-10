@@ -68,7 +68,8 @@
  - rave lead
  - droning synth
  - gated sequenz/arp
- 
+- brickwall limiter for kicktransient, aka max compression but no compression of the waveform
+- change bass to saturation chain, since i want the sub to always rumble similar
 - dotted 8th note for syncopation. 
 - gate (will shorten a clap or hi hat for more snappiness)
 - voice processing, one dry voice and one with strong compressiong for thinkness
