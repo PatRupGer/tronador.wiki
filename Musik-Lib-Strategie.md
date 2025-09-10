@@ -1,7 +1,14 @@
-# Colors 
+### Colors 
 * Green - Opener
 * Red - Peak Damage
 * Blue - Mental/Deep
 * Yellow - Uplifting
 * Orange - Voice
 * Violet - Closing 
+
+### Rating (Stars)
+* 1 - 
+* 2 - Mental, Forwad Pushing - no cracy Spheric Sounds
+* 3 - Deep, Hard Background Wobbles
+* 4 - Forward but not Wild
+* 5 - Wild
