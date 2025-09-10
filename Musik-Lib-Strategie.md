@@ -7,7 +7,7 @@
 * Violet - Closing 
 
 ### Rating (Stars)
-* 1 - 
+* 1 - Quite but strong
 * 2 - Mental, Forwad Pushing - no cracy Spheric Sounds
 * 3 - Deep, Hard Background Wobbles
 * 4 - Forward but not Wild
