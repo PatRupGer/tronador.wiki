@@ -12,3 +12,5 @@
 * 3 - Deep, Hard Background Wobbles
 * 4 - Forward but not Wild
 * 5 - Wild
+
+Ratings 1-3 are good to add some Extra Voice
