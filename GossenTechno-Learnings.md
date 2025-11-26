@@ -59,7 +59,8 @@
 - limitner for safety, to not fall ito compression
 
 
-
+### Todos
+- Processing using clipper (make the general mix loud) https://www.youtube.com/watch?v=dIZH3J1iE2E&t=1304s 
 ###Undone Yet 
 - Synth 
  - stab synth
