@@ -14,4 +14,6 @@ Now when pressing the left  "PreperationList Button" it will shine green (not bl
 When using Steps it should be made simple to toggle FX for specific Stems (like only Reverb on Vocals)
 
 1. Use the File "S4MK3Stems_WithFXTrickering.qml" from Drive - Traktor
-2. Just place it in "C:\Program Files\Native Instruments\Traktor Pro 3\Resources\qml\"
+2. Just place it in "C:\Program Files\Native Instruments\Traktor Pro 4\Resources64\qml\CSI\S4MK3"
+
+Now when you selected "Stems" on the Controller and hold shift, the bottom row of the PADs will toggle fx on each Steam.
